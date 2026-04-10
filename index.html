@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Theme Toggle -->
+  <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+
+  <div class="container">
+
+    <!-- Greeting Widget -->
+    <section class="widget greeting-widget">
+      <div id="clock">00:00</div>
+      <div id="date-display"></div>
+      <div id="greeting-text">Hello!</div>
+      <div class="name-input-row">
+        <input type="text" id="name-input" placeholder="Masukkan nama kamu..." maxlength="40" />
+        <button id="save-name-btn">Simpan</button>
+      </div>
+    </section>
+
+    <div class="grid-two">
+
+      <!-- Focus Timer Widget -->
+      <section class="widget timer-widget">
+        <h2>Focus Timer</h2>
+        <div id="timer-display">25:00</div>
+        <div class="timer-controls">
+          <button id="timer-start">▶ Start</button>
+          <button id="timer-stop">⏸ Stop</button>
+          <button id="timer-reset">↺ Reset</button>
+        </div>
+      </section>
+
+      <!-- To-Do List Widget -->
+      <section class="widget todo-widget">
+        <h2>To-Do List</h2>
+        <div class="todo-input-row">
+          <input type="text" id="task-input" placeholder="Tambah tugas baru..." maxlength="100" />
+          <button id="add-task-btn">+</button>
+        </div>
+        <p id="task-error" class="error-msg" aria-live="polite"></p>
+        <ul id="task-list"></ul>
+      </section>
+
+    </div>
+
+    <!-- Quick Links Widget -->
+    <section class="widget links-widget">
+      <h2>Quick Links</h2>
+      <div class="link-input-row">
+        <input type="text" id="link-label" placeholder="Label (contoh: GitHub)" maxlength="30" />
+        <input type="url" id="link-url" placeholder="URL (https://...)" maxlength="200" />
+        <button id="add-link-btn">+ Tambah</button>
+      </div>
+      <div id="links-container"></div>
+    </section>
+
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
